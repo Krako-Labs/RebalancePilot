@@ -1,0 +1,71 @@
+TAP version 13
+# Subtest: conserved rebalance proposal
+ok 1 - conserved rebalance proposal
+  ---
+  duration_ms: 0.51775
+  type: 'test'
+  ...
+# Subtest: cost kills trade
+ok 2 - cost kills trade
+  ---
+  duration_ms: 0.074334
+  type: 'test'
+  ...
+# Subtest: turnover bound
+ok 3 - turnover bound
+  ---
+  duration_ms: 0.070875
+  type: 'test'
+  ...
+# Subtest: target sum and cap
+ok 4 - target sum and cap
+  ---
+  duration_ms: 0.060042
+  type: 'test'
+  ...
+# Subtest: small drift skipped
+ok 5 - small drift skipped
+  ---
+  duration_ms: 0.110666
+  type: 'test'
+  ...
+# [{"legFeeBps":0,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":2,"utility":58},{"legFeeBps":10,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":6,"utility":54},{"legFeeBps":40,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":18,"utility":42},{"legFeeBps":100,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":42,"utility":18},{"legFeeBps":150,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":62,"utility":null},{"legFeeBps":200,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":82,"utility":null}]
+# Subtest: both legs cost plus fixed cost, no claimed profit
+ok 6 - both legs cost plus fixed cost, no claimed profit
+  ---
+  duration_ms: 0.74825
+  type: 'test'
+  ...
+# Subtest: caller supplied profit cannot change decision
+ok 7 - caller supplied profit cannot change decision
+  ---
+  duration_ms: 0.105
+  type: 'test'
+  ...
+# Subtest: bad quote or stale quote
+ok 8 - bad quote or stale quote
+  ---
+  duration_ms: 0.144334
+  type: 'test'
+  ...
+# Subtest: no trade band and target cap
+ok 9 - no trade band and target cap
+  ---
+  duration_ms: 0.135375
+  type: 'test'
+  ...
+# Subtest: same-input no-trade-band baseline vs cost gate
+ok 10 - same-input no-trade-band baseline vs cost gate
+  ---
+  duration_ms: 0.480125
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 56.853208
