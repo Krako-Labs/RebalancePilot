@@ -1,0 +1,22 @@
+✔ conserved rebalance proposal (0.526083ms)
+✔ cost kills trade (0.078041ms)
+✔ turnover bound (0.069291ms)
+✔ target sum and cap (0.060167ms)
+✔ small drift skipped (0.114209ms)
+✔ different directions for different target (0.449875ms)
+✔ band and cap (0.070208ms)
+✔ cost bound exact (0.068792ms)
+[{"legFeeBps":0,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":2,"utility":58},{"legFeeBps":10,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":6,"utility":54},{"legFeeBps":40,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":18,"utility":42},{"legFeeBps":100,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":42,"utility":18},{"legFeeBps":150,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":62,"utility":null},{"legFeeBps":200,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":82,"utility":null}]
+✔ both legs cost plus fixed cost, no claimed profit (0.597917ms)
+✔ caller supplied profit cannot change decision (0.09725ms)
+✔ bad quote or stale quote (0.136041ms)
+✔ no trade band and target cap (0.138916ms)
+✔ same-input no-trade-band baseline vs cost gate (0.531334ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 55.726917
