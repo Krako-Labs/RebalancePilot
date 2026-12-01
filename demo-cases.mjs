@@ -1,0 +1,2 @@
+import {fixture,evaluate} from './workflow.mjs';
+export function cases(){return ['Low cost','High cost','Insufficient capacity','Stale sell quote','At target'].map((label,i)=>{const f=fixture();if(i===1)for(const q of f.quotes.filter(Boolean)){q.feeBps=150;q.impactBps=50}if(i===2)f.quotes[0].capacityBps=1;if(i===3)f.quotes[0].at=90;if(i===4)f.target=[...f.weights];return {label,baseline:f.target.some((v,j)=>v!==f.weights[j])?'REBALANCE_PROPOSAL':'HOLD',guarded:evaluate(f),input:f}})}

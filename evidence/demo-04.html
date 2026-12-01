@@ -1,0 +1,282 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RebalancePilot</title><style>body{margin:0;background:#101723;color:#eef2f8;font:16px system-ui}main{max-width:900px;margin:auto;padding:32px 20px}h1{font-size:38px;margin:8px 0}small{color:#9cb0cb}section{background:#1b2636;border:1px solid #40516a;border-radius:12px;padding:20px;margin-top:16px}summary{cursor:pointer;font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;color:#c7d5e8}strong{color:#a7ebd0}p{line-height:1.5}.note{border-left:3px solid #f4c56a;padding-left:12px;color:#f4dca7}</style><main><small>HSK SEOUL 2026 • LOCAL PROTOTYPE</small><h1>RebalancePilot</h1><h2>Allocation decision | Cost-aware</h2><p>Compare target-weight reallocation with a fee-aware no-trade decision.</p><p class="note">Captured results from actual local code execution. Hypothetical positions / mock payments only. No wallet, HSP or transaction. Expand a scenario to inspect input and result.</p><section><details open><summary>Low cost</summary><p>Baseline: REBALANCE_PROPOSAL</p><p><strong>Guarded result: REBALANCE_PROPOSAL</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;REBALANCE_PROPOSAL&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;,
+    &quot;delta&quot;: [
+      -2000,
+      0,
+      2000
+    ],
+    &quot;drift&quot;: 2000,
+    &quot;modeledBenefitBps&quot;: 60,
+    &quot;modeledCostBps&quot;: 14,
+    &quot;netPolicyUtilityBps&quot;: 46,
+    &quot;execution&quot;: &quot;NOT_AUTHORIZED&quot;
+  },
+  &quot;input&quot;: {
+    &quot;assets&quot;: [
+      &quot;A&quot;,
+      &quot;B&quot;,
+      &quot;C&quot;
+    ],
+    &quot;weights&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;target&quot;: [
+      4000,
+      2000,
+      4000
+    ],
+    &quot;now&quot;: 100,
+    &quot;quotes&quot;: [
+      {
+        &quot;asset&quot;: &quot;A&quot;,
+        &quot;side&quot;: &quot;SELL&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      },
+      null,
+      {
+        &quot;asset&quot;: &quot;C&quot;,
+        &quot;side&quot;: &quot;BUY&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      }
+    ],
+    &quot;policy&quot;: {
+      &quot;minDrift&quot;: 500,
+      &quot;maxTurnover&quot;: 3000,
+      &quot;maxAsset&quot;: 7000,
+      &quot;driftPenaltyBps&quot;: 300,
+      &quot;fixedCostBps&quot;: 2,
+      &quot;maxAge&quot;: 5,
+      &quot;maxLegCostBps&quot;: 200
+    }
+  }
+}</pre></details></section><section><details ><summary>High cost</summary><p>Baseline: REBALANCE_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;uneconomic&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;,
+    &quot;modeledBenefitBps&quot;: 60,
+    &quot;modeledCostBps&quot;: 82
+  },
+  &quot;input&quot;: {
+    &quot;assets&quot;: [
+      &quot;A&quot;,
+      &quot;B&quot;,
+      &quot;C&quot;
+    ],
+    &quot;weights&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;target&quot;: [
+      4000,
+      2000,
+      4000
+    ],
+    &quot;now&quot;: 100,
+    &quot;quotes&quot;: [
+      {
+        &quot;asset&quot;: &quot;A&quot;,
+        &quot;side&quot;: &quot;SELL&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 150,
+        &quot;impactBps&quot;: 50,
+        &quot;capacityBps&quot;: 3000
+      },
+      null,
+      {
+        &quot;asset&quot;: &quot;C&quot;,
+        &quot;side&quot;: &quot;BUY&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 150,
+        &quot;impactBps&quot;: 50,
+        &quot;capacityBps&quot;: 3000
+      }
+    ],
+    &quot;policy&quot;: {
+      &quot;minDrift&quot;: 500,
+      &quot;maxTurnover&quot;: 3000,
+      &quot;maxAsset&quot;: 7000,
+      &quot;driftPenaltyBps&quot;: 300,
+      &quot;fixedCostBps&quot;: 2,
+      &quot;maxAge&quot;: 5,
+      &quot;maxLegCostBps&quot;: 200
+    }
+  }
+}</pre></details></section><section><details ><summary>Insufficient capacity</summary><p>Baseline: REBALANCE_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;quote&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;assets&quot;: [
+      &quot;A&quot;,
+      &quot;B&quot;,
+      &quot;C&quot;
+    ],
+    &quot;weights&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;target&quot;: [
+      4000,
+      2000,
+      4000
+    ],
+    &quot;now&quot;: 100,
+    &quot;quotes&quot;: [
+      {
+        &quot;asset&quot;: &quot;A&quot;,
+        &quot;side&quot;: &quot;SELL&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 1
+      },
+      null,
+      {
+        &quot;asset&quot;: &quot;C&quot;,
+        &quot;side&quot;: &quot;BUY&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      }
+    ],
+    &quot;policy&quot;: {
+      &quot;minDrift&quot;: 500,
+      &quot;maxTurnover&quot;: 3000,
+      &quot;maxAsset&quot;: 7000,
+      &quot;driftPenaltyBps&quot;: 300,
+      &quot;fixedCostBps&quot;: 2,
+      &quot;maxAge&quot;: 5,
+      &quot;maxLegCostBps&quot;: 200
+    }
+  }
+}</pre></details></section><section><details ><summary>Stale sell quote</summary><p>Baseline: REBALANCE_PROPOSAL</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;quote&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;assets&quot;: [
+      &quot;A&quot;,
+      &quot;B&quot;,
+      &quot;C&quot;
+    ],
+    &quot;weights&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;target&quot;: [
+      4000,
+      2000,
+      4000
+    ],
+    &quot;now&quot;: 100,
+    &quot;quotes&quot;: [
+      {
+        &quot;asset&quot;: &quot;A&quot;,
+        &quot;side&quot;: &quot;SELL&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 90,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      },
+      null,
+      {
+        &quot;asset&quot;: &quot;C&quot;,
+        &quot;side&quot;: &quot;BUY&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      }
+    ],
+    &quot;policy&quot;: {
+      &quot;minDrift&quot;: 500,
+      &quot;maxTurnover&quot;: 3000,
+      &quot;maxAsset&quot;: 7000,
+      &quot;driftPenaltyBps&quot;: 300,
+      &quot;fixedCostBps&quot;: 2,
+      &quot;maxAge&quot;: 5,
+      &quot;maxLegCostBps&quot;: 200
+    }
+  }
+}</pre></details></section><section><details ><summary>At target</summary><p>Baseline: HOLD</p><p><strong>Guarded result: HOLD</strong></p><pre>{
+  &quot;decision&quot;: {
+    &quot;action&quot;: &quot;HOLD&quot;,
+    &quot;reason&quot;: &quot;no-trade-band-or-cap&quot;,
+    &quot;mode&quot;: &quot;SIMULATION&quot;
+  },
+  &quot;input&quot;: {
+    &quot;assets&quot;: [
+      &quot;A&quot;,
+      &quot;B&quot;,
+      &quot;C&quot;
+    ],
+    &quot;weights&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;target&quot;: [
+      6000,
+      2000,
+      2000
+    ],
+    &quot;now&quot;: 100,
+    &quot;quotes&quot;: [
+      {
+        &quot;asset&quot;: &quot;A&quot;,
+        &quot;side&quot;: &quot;SELL&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      },
+      null,
+      {
+        &quot;asset&quot;: &quot;C&quot;,
+        &quot;side&quot;: &quot;BUY&quot;,
+        &quot;sizeBps&quot;: 2000,
+        &quot;at&quot;: 99,
+        &quot;feeBps&quot;: 20,
+        &quot;impactBps&quot;: 10,
+        &quot;capacityBps&quot;: 3000
+      }
+    ],
+    &quot;policy&quot;: {
+      &quot;minDrift&quot;: 500,
+      &quot;maxTurnover&quot;: 3000,
+      &quot;maxAsset&quot;: 7000,
+      &quot;driftPenaltyBps&quot;: 300,
+      &quot;fixedCostBps&quot;: 2,
+      &quot;maxAge&quot;: 5,
+      &quot;maxLegCostBps&quot;: 200
+    }
+  }
+}</pre></details></section></main></html>

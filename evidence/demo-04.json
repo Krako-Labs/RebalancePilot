@@ -1,0 +1,298 @@
+[
+  {
+    "label": "Low cost",
+    "baseline": "REBALANCE_PROPOSAL",
+    "guarded": {
+      "action": "REBALANCE_PROPOSAL",
+      "mode": "SIMULATION",
+      "delta": [
+        -2000,
+        0,
+        2000
+      ],
+      "drift": 2000,
+      "modeledBenefitBps": 60,
+      "modeledCostBps": 14,
+      "netPolicyUtilityBps": 46,
+      "execution": "NOT_AUTHORIZED"
+    },
+    "input": {
+      "assets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "weights": [
+        6000,
+        2000,
+        2000
+      ],
+      "target": [
+        4000,
+        2000,
+        4000
+      ],
+      "now": 100,
+      "quotes": [
+        {
+          "asset": "A",
+          "side": "SELL",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        },
+        null,
+        {
+          "asset": "C",
+          "side": "BUY",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        }
+      ],
+      "policy": {
+        "minDrift": 500,
+        "maxTurnover": 3000,
+        "maxAsset": 7000,
+        "driftPenaltyBps": 300,
+        "fixedCostBps": 2,
+        "maxAge": 5,
+        "maxLegCostBps": 200
+      }
+    }
+  },
+  {
+    "label": "High cost",
+    "baseline": "REBALANCE_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "uneconomic",
+      "mode": "SIMULATION",
+      "modeledBenefitBps": 60,
+      "modeledCostBps": 82
+    },
+    "input": {
+      "assets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "weights": [
+        6000,
+        2000,
+        2000
+      ],
+      "target": [
+        4000,
+        2000,
+        4000
+      ],
+      "now": 100,
+      "quotes": [
+        {
+          "asset": "A",
+          "side": "SELL",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 150,
+          "impactBps": 50,
+          "capacityBps": 3000
+        },
+        null,
+        {
+          "asset": "C",
+          "side": "BUY",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 150,
+          "impactBps": 50,
+          "capacityBps": 3000
+        }
+      ],
+      "policy": {
+        "minDrift": 500,
+        "maxTurnover": 3000,
+        "maxAsset": 7000,
+        "driftPenaltyBps": 300,
+        "fixedCostBps": 2,
+        "maxAge": 5,
+        "maxLegCostBps": 200
+      }
+    }
+  },
+  {
+    "label": "Insufficient capacity",
+    "baseline": "REBALANCE_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "quote",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "assets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "weights": [
+        6000,
+        2000,
+        2000
+      ],
+      "target": [
+        4000,
+        2000,
+        4000
+      ],
+      "now": 100,
+      "quotes": [
+        {
+          "asset": "A",
+          "side": "SELL",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 1
+        },
+        null,
+        {
+          "asset": "C",
+          "side": "BUY",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        }
+      ],
+      "policy": {
+        "minDrift": 500,
+        "maxTurnover": 3000,
+        "maxAsset": 7000,
+        "driftPenaltyBps": 300,
+        "fixedCostBps": 2,
+        "maxAge": 5,
+        "maxLegCostBps": 200
+      }
+    }
+  },
+  {
+    "label": "Stale sell quote",
+    "baseline": "REBALANCE_PROPOSAL",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "quote",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "assets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "weights": [
+        6000,
+        2000,
+        2000
+      ],
+      "target": [
+        4000,
+        2000,
+        4000
+      ],
+      "now": 100,
+      "quotes": [
+        {
+          "asset": "A",
+          "side": "SELL",
+          "sizeBps": 2000,
+          "at": 90,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        },
+        null,
+        {
+          "asset": "C",
+          "side": "BUY",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        }
+      ],
+      "policy": {
+        "minDrift": 500,
+        "maxTurnover": 3000,
+        "maxAsset": 7000,
+        "driftPenaltyBps": 300,
+        "fixedCostBps": 2,
+        "maxAge": 5,
+        "maxLegCostBps": 200
+      }
+    }
+  },
+  {
+    "label": "At target",
+    "baseline": "HOLD",
+    "guarded": {
+      "action": "HOLD",
+      "reason": "no-trade-band-or-cap",
+      "mode": "SIMULATION"
+    },
+    "input": {
+      "assets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "weights": [
+        6000,
+        2000,
+        2000
+      ],
+      "target": [
+        6000,
+        2000,
+        2000
+      ],
+      "now": 100,
+      "quotes": [
+        {
+          "asset": "A",
+          "side": "SELL",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        },
+        null,
+        {
+          "asset": "C",
+          "side": "BUY",
+          "sizeBps": 2000,
+          "at": 99,
+          "feeBps": 20,
+          "impactBps": 10,
+          "capacityBps": 3000
+        }
+      ],
+      "policy": {
+        "minDrift": 500,
+        "maxTurnover": 3000,
+        "maxAsset": 7000,
+        "driftPenaltyBps": 300,
+        "fixedCostBps": 2,
+        "maxAge": 5,
+        "maxLegCostBps": 200
+      }
+    }
+  }
+]
