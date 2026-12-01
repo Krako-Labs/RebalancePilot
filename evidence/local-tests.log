@@ -1,0 +1,13 @@
+✔ conserved rebalance proposal (0.732709ms)
+✔ cost kills trade (0.09275ms)
+✔ turnover bound (0.072709ms)
+✔ target sum and cap (0.067708ms)
+✔ small drift skipped (0.134125ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54.452792
