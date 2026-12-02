@@ -1,0 +1,17 @@
+{
+  "project": "RebalancePilot",
+  "node": "v26.7.0",
+  "files": {
+    "preview.mjs": "0a844ea84a600961390b363a8092b0a17f228b51144ffee1694f95b5cc605ab9",
+    "preview.html": "b4e904f29e46f2c66b6aab0a1f959a7de1591ccd37652cdeae848ef63694bc83",
+    "preview.test.mjs": "3e7d5c4f1d3f2a11e680de61440452f7b92676f58facde53eaeb29730ad3d647",
+    "proof-cases.mjs": "5cf639a90d64f97c9bf1be56390d35a781268a64e6f77292e18bf8cf6208524a",
+    "demo-cases.mjs": "d02579cb4f7e7cdf4e6046e81f7dcc09c704597760d32f4da60038ac9ae7a020",
+    "workflow.mjs": "fc42b8c96837b5f755a35e4a52ff207e02dfb3efeb2edd3821a1126ba1af446b",
+    "gas-cost.mjs": "59574c12c40fff282f2d8d8a4dd95c556be2a0f11d8cd7cdd22cbcb8179bedbf"
+  },
+  "previewTest": "{\"actions\":[\"REBALANCE_PROPOSAL\",\"HOLD\",\"HOLD\",\"HOLD\",\"HOLD\",\"COST_BOUND_PROPOSAL\",\"HOLD\",\"HOLD\"],\"operatorRoutesBlocked\":7,\"rerun\":true}\n✔ isolated preview executes core scenarios and rejects operator routes (30.895709ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 49.036625\n",
+  "permissionCheck": "permission negative checks passed\n",
+  "network": "Network allowed for loopback test; not a network sandbox",
+  "mode": "FIXTURE_ONLY_NO_WALLET_NO_HSP"
+}

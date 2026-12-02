@@ -1,0 +1,17 @@
+{
+  "project": "RebalancePilot",
+  "baseCommit": "98af072d95f7543b3984cb0b08078cceefb39344",
+  "tests": {
+    "tests": 47,
+    "pass": 47,
+    "fail": 0
+  },
+  "fixturePortable": "PASS",
+  "bundleVerification": "PASS",
+  "priorVideoHash": "PASS",
+  "priorVideoDecode": "PASS",
+  "humanReview": "pending",
+  "publicRelease": "not authorized",
+  "settlement": "not performed",
+  "submission": "not performed"
+}
