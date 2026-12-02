@@ -1,0 +1,156 @@
+{
+  "browser": "Chrome CDP",
+  "checks": [
+    {
+      "width": 1200,
+      "action": "REBALANCE_PROPOSAL",
+      "label": "Low cost",
+      "runId": "a1d8e584-4823-4a74-be69-571773eb7163",
+      "scenarioId": 0,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "High cost",
+      "runId": "8d19b56e-503c-4741-9b8b-cae557a5d8c3",
+      "scenarioId": 1,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Insufficient capacity",
+      "runId": "38583629-cda9-4b00-a0ee-5787d6ae544f",
+      "scenarioId": 2,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale sell quote",
+      "runId": "6d960be7-b12e-4415-9d4c-27cafeb40869",
+      "scenarioId": 3,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "At target",
+      "runId": "7fce7df6-01ae-46f5-8760-45872097f704",
+      "scenarioId": 4,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "COST_BOUND_PROPOSAL",
+      "label": "Gas within bound",
+      "runId": "d29db41e-9021-4071-9c7c-5926db130f43",
+      "scenarioId": 5,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Gas breaches bound",
+      "runId": "e5c79b46-a723-47f6-be25-0569acaebf62",
+      "scenarioId": 6,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Unknown gas",
+      "runId": "e89049d7-5300-4f9e-a955-1d522a69c546",
+      "scenarioId": 7,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "REBALANCE_PROPOSAL",
+      "label": "Low cost",
+      "runId": "0b57e377-b902-4c18-bd91-851a3142dd2a",
+      "scenarioId": 0,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "High cost",
+      "runId": "54002e5b-a3ea-49f6-b6ca-9445c7f907eb",
+      "scenarioId": 1,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Insufficient capacity",
+      "runId": "c98c46cc-fc11-4af2-9424-7bc06bda7ff4",
+      "scenarioId": 2,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale sell quote",
+      "runId": "f0388514-ad46-4020-884d-7e3760b4ce13",
+      "scenarioId": 3,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "At target",
+      "runId": "90a8c16c-e7a3-4bc7-ae62-432121bf5b62",
+      "scenarioId": 4,
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "COST_BOUND_PROPOSAL",
+      "label": "Gas within bound",
+      "runId": "84f5a9b9-4550-4aef-9be4-bcd8d0e0dabd",
+      "scenarioId": 5,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Gas breaches bound",
+      "runId": "2f35672a-8af5-4213-8eea-a9fc4c44bae1",
+      "scenarioId": 6,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Unknown gas",
+      "runId": "915dfb89-6aa6-4d93-b4d1-65bc275c4054",
+      "scenarioId": 7,
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    }
+  ],
+  "staleSelectionCleared": {
+    "proof": "",
+    "decision": "",
+    "evidence": "",
+    "baseline": "",
+    "status": "Scenario changed · run to see its result"
+  }
+}

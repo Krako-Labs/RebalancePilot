@@ -51,3 +51,7 @@ Browser runs live quote AI screen. Strict schema addresses earlier truncated mar
 ## 20:00 KST regression checkpoint
 
 Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.
+
+## 2026-12-03 01:00 current preview
+
+Scenario response binding and stale result clearing; current evidence in CURRENT_STATUS.md. Public HSKSwap quote reads and local AI review were previously recorded; HashKey Testnet RPC was verified. No swap or actual portfolio.

@@ -1,5 +1,20 @@
 # RebalancePilot
 
+Compare threshold rebalancing with a cost-aware allocation decision. Low-cost fixture → proposal; high cost or gas bound → HOLD.
+
+HSK Chain Horizon Hackathon Seoul 2026 · Trading · Team Krako.
+
+**Start here:** Node.js 26, `node preview.mjs` → open the printed loopback URL. This is a fixture-only preview that runs real local project code, not a live transaction. Public HSKSwap quote reads and local AI review were previously recorded; HashKey Testnet RPC was verified. No swap or actual portfolio.
+
+- [Judge preview](PREVIEW.md) — isolated scenario execution
+- [Submission preparation](SUBMISSION_DRAFT.md) — entry draft, evidence limits and approval gates
+- [Current evidence](CURRENT_STATUS.md) — reproducible checks and current blockers
+
+<br />
+
+## Development history (dated checkpoints)
+
+
 Cost-aware target allocation under owner-defined risk limits.
 
 HSK Seoul 2026, Track 1 Trading. Local decision spike only: not a production service, not live payment/trading. Run `node --test core.test.mjs`. See run card, concept comparison, capability ledger and evidence. Check target conservation, caps, drift and positive net modeled benefit; real quote, AI strategy, swaps pending.
