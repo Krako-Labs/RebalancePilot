@@ -31,7 +31,9 @@ Open the printed loopback address. Inspect live allocation routes. See the READM
 
 ## Evidence and limits
 
-Public HSK mainnet quote reads plus local AI; no actual holdings or rebalance.
+Actual HSKSwap testnet (chain 133) independent forward/reverse quotes shown in Chrome on Dec 3, 04:00 KST. No actual holdings, rebalance or realized return. See [read-only sponsor UI evidence](evidence/sponsor-ui-0400.json).
+
+Private fixture preview export: [instructions](JUDGE_BUNDLE.md). No public deployment.
 
 Separate read-only chain data, synthetic inputs, actual local work, and settlement evidence. The event-authored presentation and transport patterns are shared across the four builds and must be disclosed; shared-helper eligibility remains subject to organizer rules. No copied prior winner implementation is claimed.
 

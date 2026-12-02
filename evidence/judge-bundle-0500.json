@@ -1,0 +1,20 @@
+{
+  "project": "RebalancePilot",
+  "manifest": {
+    "project": "RebalancePilot",
+    "mode": "FIXTURE_ONLY",
+    "sha256": {
+      "README.md": "0042a9d025153fa9452ae6dab57478117002eab885cac5d9a45adb20373c2b50",
+      "demo-cases.mjs": "d02579cb4f7e7cdf4e6046e81f7dcc09c704597760d32f4da60038ac9ae7a020",
+      "gas-cost.mjs": "59574c12c40fff282f2d8d8a4dd95c556be2a0f11d8cd7cdd22cbcb8179bedbf",
+      "preview.html": "b4e904f29e46f2c66b6aab0a1f959a7de1591ccd37652cdeae848ef63694bc83",
+      "preview.mjs": "0a844ea84a600961390b363a8092b0a17f228b51144ffee1694f95b5cc605ab9",
+      "preview.test.mjs": "3e7d5c4f1d3f2a11e680de61440452f7b92676f58facde53eaeb29730ad3d647",
+      "proof-cases.mjs": "5cf639a90d64f97c9bf1be56390d35a781268a64e6f77292e18bf8cf6208524a",
+      "verify-bundle.mjs": "ea7d4534eeb2ac0ab59337bc1439d65004429d600bd540e6afcce76de67ba014",
+      "workflow.mjs": "fc42b8c96837b5f755a35e4a52ff207e02dfb3efeb2edd3821a1126ba1af446b"
+    }
+  },
+  "verification": "Verified RebalancePilot (9 files; fixture only)",
+  "mode": "private candidate only; temporary output removed"
+}
