@@ -1,0 +1,166 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 17f7831f-318f-47a1-b3a8-4b4a447da2dc",
+  "summary": "WETH · hypothetical benefit 30 bps vs quote cost 61 bps: HOLD · MATCHES_SCREEN · Including gas proxy 187 bps: HOLD_COST_PROXY | WETH · hypothetical benefit 100 bps vs quote cost 61 bps: REVIEW_QUOTE · MATCHES_SCREEN · Including gas proxy 187 bps: HOLD_COST_PROXY | Final action: HOLD. No rebalance executed.",
+  "proof": {
+    "runId": "17f7831f-318f-47a1-b3a8-4b4a447da2dc",
+    "at": "2026-12-02T08:59:39.973Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "LIVE QUOTE / HYPOTHETICAL POLICY SCREEN",
+      "block": "0x1d7ea35",
+      "hash": "0x0ba88f3ad9e62549c96327cf2db2283b162d0ed162aeb8303ddaab115489013c",
+      "quoteBlockCheck": {
+        "status": "MATCHED_RECENT_BLOCK",
+        "ageSeconds": 18,
+        "execution": "NOT_AUTHORIZED"
+      },
+      "portfolio": {
+        "mode": "HYPOTHETICAL_MARKS_CASH_ONLY",
+        "values": {
+          "USDT": 4000000,
+          "WHSK": 2000000,
+          "WETH": 1000000,
+          "WBTC": 1000000
+        },
+        "targets": {
+          "USDT": 2500,
+          "WHSK": 2500,
+          "WETH": 2500,
+          "WBTC": 2500
+        },
+        "bandBps": 100,
+        "beforeL1DriftBps": "5000",
+        "orders": [
+          {
+            "asset": "WETH",
+            "inputUSDT": "1000000",
+            "quote": {
+              "asset": "WETH",
+              "fee": 3000,
+              "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+              "inputUSDT": "1000000",
+              "assetRaw": "591353542123116",
+              "returnUSDT": "993961",
+              "gas": "73606",
+              "reverseGas": "82527",
+              "lossBps": 61,
+              "status": "WITHIN_QUOTE_BOUND"
+            },
+            "gas": {
+              "units": "73606",
+              "priceWei": "500001000000",
+              "budgetWei": "73606147212000000",
+              "mode": "2X_QUOTER_SCENARIO_NOT_TRANSACTION_ESTIMATE",
+              "execution": "NOT_AUTHORIZED"
+            },
+            "action": "HOLD",
+            "execution": "NOT_AUTHORIZED"
+          },
+          {
+            "asset": "WBTC",
+            "inputUSDT": "1000000",
+            "quote": {
+              "asset": "WBTC",
+              "fee": 3000,
+              "pool": "0xd9ea2ce468957ba49ccc38c4758ed6ecd561449a",
+              "inputUSDT": "1000000",
+              "assetRaw": "1648",
+              "returnUSDT": "993345",
+              "gas": "81327",
+              "reverseGas": "73884",
+              "lossBps": 67,
+              "status": "WITHIN_QUOTE_BOUND"
+            },
+            "gas": {
+              "units": "81327",
+              "priceWei": "500001000000",
+              "budgetWei": "81327162654000000",
+              "mode": "2X_QUOTER_SCENARIO_NOT_TRANSACTION_ESTIMATE",
+              "execution": "NOT_AUTHORIZED"
+            },
+            "action": "HOLD",
+            "execution": "NOT_AUTHORIZED"
+          }
+        ],
+        "unallocatedCashExcessRaw": "0",
+        "execution": "NOT_AUTHORIZED"
+      },
+      "gasPriceWei": "0x746a61ca40",
+      "results": [
+        {
+          "raw": "{\"action\":\"HOLD\"}",
+          "model": "gemma3:4b",
+          "decision": {
+            "asset": "WETH",
+            "benefitBps": 30,
+            "best": {
+              "asset": "WETH",
+              "fee": 3000,
+              "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+              "inputUSDT": "1000000",
+              "assetRaw": "591353542123116",
+              "returnUSDT": "993961",
+              "gas": "73606",
+              "reverseGas": "82527",
+              "lossBps": 61,
+              "status": "WITHIN_QUOTE_BOUND"
+            },
+            "screen": "HOLD",
+            "action": "HOLD",
+            "reason": "Gas, independent valuation and complete allocation unverified",
+            "execution": "NOT_AUTHORIZED",
+            "ai": "MATCHES_SCREEN",
+            "costProxy": {
+              "mode": "ROUNDTRIP_PLUS_GAS_PROXY",
+              "gasUSDTMinor": "12593",
+              "quoteLossMinor": "6039",
+              "totalCostBps": "187",
+              "benefitBps": 30,
+              "screen": "HOLD_COST_PROXY",
+              "action": "HOLD",
+              "execution": "NOT_AUTHORIZED"
+            }
+          }
+        },
+        {
+          "raw": "{\"action\": \"REVIEW_QUOTE\"}",
+          "model": "gemma3:4b",
+          "decision": {
+            "asset": "WETH",
+            "benefitBps": 100,
+            "best": {
+              "asset": "WETH",
+              "fee": 3000,
+              "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+              "inputUSDT": "1000000",
+              "assetRaw": "591353542123116",
+              "returnUSDT": "993961",
+              "gas": "73606",
+              "reverseGas": "82527",
+              "lossBps": 61,
+              "status": "WITHIN_QUOTE_BOUND"
+            },
+            "screen": "REVIEW_QUOTE",
+            "action": "HOLD",
+            "reason": "Gas, independent valuation and complete allocation unverified",
+            "execution": "NOT_AUTHORIZED",
+            "ai": "MATCHES_SCREEN",
+            "costProxy": {
+              "mode": "ROUNDTRIP_PLUS_GAS_PROXY",
+              "gasUSDTMinor": "12593",
+              "quoteLossMinor": "6039",
+              "totalCostBps": "187",
+              "benefitBps": 100,
+              "screen": "HOLD_COST_PROXY",
+              "action": "HOLD",
+              "execution": "NOT_AUTHORIZED"
+            }
+          }
+        }
+      ],
+      "limit": "One USDT probe, not portfolio value or executable allocation. Roundtrip cost is a screening proxy, not one-way cost. Gas unverified. No trade."
+    }
+  }
+}
