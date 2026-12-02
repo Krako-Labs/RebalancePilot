@@ -1,0 +1,31 @@
+{
+  "kind": "live browser recording; sampled frames, scripted interactions, no wallet or payment",
+  "checks": [
+    {
+      "scenario": 0,
+      "action": "REBALANCE_PROPOSAL",
+      "label": "Low cost",
+      "runId": "ac519da3-6901-4581-92c2-cd819330970e",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 1,
+      "action": "HOLD",
+      "label": "High cost",
+      "runId": "bf4971a7-d11c-443a-bab9-601c687dbe80",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "scenario": 6,
+      "action": "HOLD",
+      "label": "Gas breaches bound",
+      "runId": "f946f964-a978-4892-8a3c-429f1b5878dd",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    }
+  ],
+  "frames": 73,
+  "elapsedMs": 19004
+}
