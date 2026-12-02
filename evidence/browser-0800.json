@@ -1,0 +1,133 @@
+{
+  "browser": "Chrome CDP",
+  "checks": [
+    {
+      "width": 1200,
+      "action": "REBALANCE_PROPOSAL",
+      "label": "Low cost",
+      "runId": "a26dd893-7d22-4ba5-9c77-bf0bf41723fa",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "High cost",
+      "runId": "4af51004-a674-484a-84e7-4378e1a23c1c",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Insufficient capacity",
+      "runId": "2eb617b2-deb2-4cd8-9b1b-60a70a6cf0b9",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Stale sell quote",
+      "runId": "a8087b18-5917-4e85-ba2b-098fdf5770d8",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "At target",
+      "runId": "458b9a90-6bb0-4bf0-8494-4505b08212ec",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "COST_BOUND_PROPOSAL",
+      "label": "Gas within bound",
+      "runId": "74335e52-5add-457e-85d0-74d23318a5eb",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Gas breaches bound",
+      "runId": "0b2267fc-a49f-40a0-ae88-67e752a57793",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "action": "HOLD",
+      "label": "Unknown gas",
+      "runId": "53f4406f-d580-47da-81bc-b5b114d9bfb3",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "REBALANCE_PROPOSAL",
+      "label": "Low cost",
+      "runId": "7cea23bc-3a12-4fb3-afa7-029ac7ad1dce",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "High cost",
+      "runId": "03a3321a-2b21-426b-a449-3ceb14d7ca11",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Insufficient capacity",
+      "runId": "98213699-b2f5-4727-be4a-f398d8c1b418",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Stale sell quote",
+      "runId": "496a459b-510c-4e52-a1d1-09af4061b9c1",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "At target",
+      "runId": "3bc26fa8-de80-49a2-a22e-3d070d1d3b71",
+      "evidence": "Evidence: SYNTHETIC_ALLOCATION_INPUT",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "COST_BOUND_PROPOSAL",
+      "label": "Gas within bound",
+      "runId": "9cb1625b-7b7a-47ad-9201-3b97444ec41c",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Gas breaches bound",
+      "runId": "74d5e0d8-2846-4d6e-bfe9-d993c93a406d",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "action": "HOLD",
+      "label": "Unknown gas",
+      "runId": "bd8129a7-11bb-4540-8d1a-49e600e81284",
+      "evidence": "Evidence: SYNTHETIC_COST_SCENARIO",
+      "overflow": false
+    }
+  ]
+}

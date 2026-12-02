@@ -1,0 +1,296 @@
+TAP version 13
+# Subtest: model selection is a closed enum and never a command
+ok 1 - model selection is a closed enum and never a command
+  ---
+  duration_ms: 2.052291
+  type: 'test'
+  ...
+# Subtest: same input different owner benefit changes screen not authorization
+ok 2 - same input different owner benefit changes screen not authorization
+  ---
+  duration_ms: 0.492916
+  type: 'test'
+  ...
+# Subtest: missing or mismatched size and model output fail closed
+ok 3 - missing or mismatched size and model output fail closed
+  ---
+  duration_ms: 0.073875
+  type: 'test'
+  ...
+# Subtest: strict structured response rejects malformed or extra fields
+ok 4 - strict structured response rejects malformed or extra fields
+  ---
+  duration_ms: 0.091458
+  type: 'test'
+  ...
+# Subtest: universe reports missing token units separately from absent pools
+ok 5 - universe reports missing token units separately from absent pools
+  ---
+  duration_ms: 0.751666
+  type: 'test'
+  ...
+# Subtest: cash-only allocation buys two deficits and retains cash target
+ok 6 - cash-only allocation buys two deficits and retains cash target
+  ---
+  duration_ms: 0.928333
+  type: 'test'
+  ...
+# Subtest: no excess cash, band, or invalid target cannot create trades
+ok 7 - no excess cash, band, or invalid target cannot create trades
+  ---
+  duration_ms: 0.181292
+  type: 'test'
+  ...
+# Subtest: conserved rebalance proposal
+ok 8 - conserved rebalance proposal
+  ---
+  duration_ms: 0.512875
+  type: 'test'
+  ...
+# Subtest: cost kills trade
+ok 9 - cost kills trade
+  ---
+  duration_ms: 0.073
+  type: 'test'
+  ...
+# Subtest: turnover bound
+ok 10 - turnover bound
+  ---
+  duration_ms: 0.061583
+  type: 'test'
+  ...
+# Subtest: target sum and cap
+ok 11 - target sum and cap
+  ---
+  duration_ms: 0.060125
+  type: 'test'
+  ...
+# Subtest: small drift skipped
+ok 12 - small drift skipped
+  ---
+  duration_ms: 0.277833
+  type: 'test'
+  ...
+# Subtest: cost scenario never upgrades a stale-oracle HOLD; block mismatch rejected
+ok 13 - cost scenario never upgrades a stale-oracle HOLD; block mismatch rejected
+  ---
+  duration_ms: 0.62375
+  type: 'test'
+  ...
+# Subtest: current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+ok 14 - current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+  ---
+  duration_ms: 61.248792
+  type: 'test'
+  ...
+# Subtest: judge demo cases execute the real local workflow
+ok 15 - judge demo cases execute the real local workflow
+  ---
+  duration_ms: 1.097042
+  type: 'test'
+  ...
+# Subtest: gas-inclusive result in USDC units
+ok 16 - gas-inclusive result in USDC units
+  ---
+  duration_ms: 0.50225
+  type: 'test'
+  ...
+# Subtest: quote-only baseline passes; total cost breaches bound
+ok 17 - quote-only baseline passes; total cost breaches bound
+  ---
+  duration_ms: 0.083833
+  type: 'test'
+  ...
+# Subtest: buy token shortfall converted into stablecoin and unknown gas fails closed
+ok 18 - buy token shortfall converted into stablecoin and unknown gas fails closed
+  ---
+  duration_ms: 0.234625
+  type: 'test'
+  ...
+# {"scenarios":8,"actions":["REBALANCE_PROPOSAL","HOLD","HOLD","HOLD","HOLD","COST_BOUND_PROPOSAL","HOLD","HOLD"],"rerun":true,"negativeRoutes":3}
+# Subtest: interactive loopback endpoint executes every fixture on demand
+ok 19 - interactive loopback endpoint executes every fixture on demand
+  ---
+  duration_ms: 59.084375
+  type: 'test'
+  ...
+# {"manifestFiles":9,"checks":"clean runtime; existing destination; modified; extra; missing; symlink; restored","previewTest":"{\\"actions\\":[\\"REBALANCE_PROPOSAL\\",\\"HOLD\\",\\"HOLD\\",\\"HOLD\\",\\"HOLD\\",\\"COST_BOUND_PROPOSAL\\",\\"HOLD\\",\\"HOLD\\"],\\"operatorRoutesBlocked\\":7,\\"rerun\\":true}\\n✔ isolated preview executes core scenarios and rejects operator routes (33.561459ms)\\nℹ tests 1\\nℹ suites 0\\nℹ pass 1\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 55.122375\\n"}
+# Subtest: private export runs from clean directory, refuses overwrite, and detects missing/extra/tampered files
+ok 20 - private export runs from clean directory, refuses overwrite, and detects missing/extra/tampered files
+  ---
+  duration_ms: 407.581625
+  type: 'test'
+  ...
+# Subtest: judge demo explains comparison and exposes honest evidence mode
+ok 21 - judge demo explains comparison and exposes honest evidence mode
+  ---
+  duration_ms: 45.164667
+  type: 'test'
+  ...
+# Subtest: different directions for different target
+ok 22 - different directions for different target
+  ---
+  duration_ms: 0.463167
+  type: 'test'
+  ...
+# Subtest: band and cap
+ok 23 - band and cap
+  ---
+  duration_ms: 0.075917
+  type: 'test'
+  ...
+# Subtest: cost bound exact
+ok 24 - cost bound exact
+  ---
+  duration_ms: 0.072833
+  type: 'test'
+  ...
+# Subtest: native gas arithmetic stays exact and non-executable
+ok 25 - native gas arithmetic stays exact and non-executable
+  ---
+  duration_ms: 0.478584
+  type: 'test'
+  ...
+# Subtest: invalid and absent gas evidence fails closed
+ok 26 - invalid and absent gas evidence fails closed
+  ---
+  duration_ms: 0.095916
+  type: 'test'
+  ...
+# {"actions":["REBALANCE_PROPOSAL","HOLD","HOLD","HOLD","HOLD","COST_BOUND_PROPOSAL","HOLD","HOLD"],"operatorRoutesBlocked":7,"rerun":true}
+# Subtest: isolated preview executes core scenarios and rejects operator routes
+ok 27 - isolated preview executes core scenarios and rejects operator routes
+  ---
+  duration_ms: 78.224375
+  type: 'test'
+  ...
+# Subtest: matched recent block never authorizes trade
+ok 28 - matched recent block never authorizes trade
+  ---
+  duration_ms: 0.863375
+  type: 'test'
+  ...
+# Subtest: mismatch, future, stale, malformed and RPC failure hold
+ok 29 - mismatch, future, stale, malformed and RPC failure hold
+  ---
+  duration_ms: 0.19675
+  type: 'test'
+  ...
+# Subtest: non-canonical or non-string timestamps never validate
+ok 30 - non-canonical or non-string timestamps never validate
+  ---
+  duration_ms: 0.089208
+  type: 'test'
+  ...
+# Subtest: same block and exact intermediate units required
+ok 31 - same block and exact intermediate units required
+  ---
+  duration_ms: 0.442916
+  type: 'test'
+  ...
+# Subtest: write methods and malformed evidence blocked
+ok 32 - write methods and malformed evidence blocked
+  ---
+  duration_ms: 0.827084
+  type: 'test'
+  ...
+# Subtest: absence of pools never becomes executable route
+ok 33 - absence of pools never becomes executable route
+  ---
+  duration_ms: 0.306791
+  type: 'test'
+  ...
+# Subtest: missing contract or inconsistent block rejected
+ok 34 - missing contract or inconsistent block rejected
+  ---
+  duration_ms: 11.02975
+  type: 'test'
+  ...
+# Subtest: sponsor UI exposes read-only evidence and rejects wrong chain, execution claims and request bodies
+ok 35 - sponsor UI exposes read-only evidence and rejects wrong chain, execution claims and request bodies
+  ---
+  duration_ms: 44.720167
+  type: 'test'
+  ...
+# Subtest: testnet preflight is not a DEX trade
+ok 36 - testnet preflight is not a DEX trade
+  ---
+  duration_ms: 0.563542
+  type: 'test'
+  ...
+# Subtest: reject mainnet, malformed, stale and future blocks and zero gas
+ok 37 - reject mainnet, malformed, stale and future blocks and zero gas
+  ---
+  duration_ms: 0.304459
+  type: 'test'
+  ...
+# Subtest: testnet UI executes read-only check and refuses mainnet or execution claims
+ok 38 - testnet UI executes read-only check and refuses mainnet or execution claims
+  ---
+  duration_ms: 22.587
+  type: 'test'
+  ...
+# Subtest: quote-only pass becomes hold after roundtrip gas
+ok 39 - quote-only pass becomes hold after roundtrip gas
+  ---
+  duration_ms: 0.7515
+  type: 'test'
+  ...
+# Subtest: missing gas or bad route fails closed
+ok 40 - missing gas or bad route fails closed
+  ---
+  duration_ms: 0.118375
+  type: 'test'
+  ...
+# Subtest: proxy pass is not authorization
+ok 41 - proxy pass is not authorization
+  ---
+  duration_ms: 0.072333
+  type: 'test'
+  ...
+# Subtest: round-trip quote cost uses integer bounds
+ok 42 - round-trip quote cost uses integer bounds
+  ---
+  duration_ms: 0.828666
+  type: 'test'
+  ...
+# [{"legFeeBps":0,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":2,"utility":58},{"legFeeBps":10,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":6,"utility":54},{"legFeeBps":40,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":18,"utility":42},{"legFeeBps":100,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":42,"utility":18},{"legFeeBps":150,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":62,"utility":null},{"legFeeBps":200,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":82,"utility":null}]
+# Subtest: both legs cost plus fixed cost, no claimed profit
+ok 43 - both legs cost plus fixed cost, no claimed profit
+  ---
+  duration_ms: 0.623084
+  type: 'test'
+  ...
+# Subtest: caller supplied profit cannot change decision
+ok 44 - caller supplied profit cannot change decision
+  ---
+  duration_ms: 0.097709
+  type: 'test'
+  ...
+# Subtest: bad quote or stale quote
+ok 45 - bad quote or stale quote
+  ---
+  duration_ms: 0.132583
+  type: 'test'
+  ...
+# Subtest: no trade band and target cap
+ok 46 - no trade band and target cap
+  ---
+  duration_ms: 0.089542
+  type: 'test'
+  ...
+# Subtest: same-input no-trade-band baseline vs cost gate
+ok 47 - same-input no-trade-band baseline vs cost gate
+  ---
+  duration_ms: 0.458917
+  type: 'test'
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 496.387458
