@@ -1,0 +1,174 @@
+TAP version 13
+# Subtest: model selection is a closed enum and never a command
+ok 1 - model selection is a closed enum and never a command
+  ---
+  duration_ms: 1.671375
+  type: 'test'
+  ...
+# Subtest: same input different owner benefit changes screen not authorization
+ok 2 - same input different owner benefit changes screen not authorization
+  ---
+  duration_ms: 0.828625
+  type: 'test'
+  ...
+# Subtest: missing or mismatched size and model output fail closed
+ok 3 - missing or mismatched size and model output fail closed
+  ---
+  duration_ms: 0.089291
+  type: 'test'
+  ...
+# Subtest: strict structured response rejects malformed or extra fields
+ok 4 - strict structured response rejects malformed or extra fields
+  ---
+  duration_ms: 0.533166
+  type: 'test'
+  ...
+# Subtest: universe reports missing token units separately from absent pools
+ok 5 - universe reports missing token units separately from absent pools
+  ---
+  duration_ms: 0.725833
+  type: 'test'
+  ...
+# Subtest: conserved rebalance proposal
+ok 6 - conserved rebalance proposal
+  ---
+  duration_ms: 0.501208
+  type: 'test'
+  ...
+# Subtest: cost kills trade
+ok 7 - cost kills trade
+  ---
+  duration_ms: 0.076167
+  type: 'test'
+  ...
+# Subtest: turnover bound
+ok 8 - turnover bound
+  ---
+  duration_ms: 0.071
+  type: 'test'
+  ...
+# Subtest: target sum and cap
+ok 9 - target sum and cap
+  ---
+  duration_ms: 0.067209
+  type: 'test'
+  ...
+# Subtest: small drift skipped
+ok 10 - small drift skipped
+  ---
+  duration_ms: 0.101959
+  type: 'test'
+  ...
+# Subtest: cost scenario never upgrades a stale-oracle HOLD; block mismatch rejected
+ok 11 - cost scenario never upgrades a stale-oracle HOLD; block mismatch rejected
+  ---
+  duration_ms: 0.620041
+  type: 'test'
+  ...
+# Subtest: current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+ok 12 - current endpoint reruns, rejects concurrent/cross-origin calls and fails closed
+  ---
+  duration_ms: 46.103875
+  type: 'test'
+  ...
+# Subtest: judge demo cases execute the real local workflow
+ok 13 - judge demo cases execute the real local workflow
+  ---
+  duration_ms: 1.061084
+  type: 'test'
+  ...
+# Subtest: gas-inclusive result in USDC units
+ok 14 - gas-inclusive result in USDC units
+  ---
+  duration_ms: 0.494291
+  type: 'test'
+  ...
+# Subtest: quote-only baseline passes; total cost breaches bound
+ok 15 - quote-only baseline passes; total cost breaches bound
+  ---
+  duration_ms: 0.083125
+  type: 'test'
+  ...
+# Subtest: buy token shortfall converted into stablecoin and unknown gas fails closed
+ok 16 - buy token shortfall converted into stablecoin and unknown gas fails closed
+  ---
+  duration_ms: 0.083541
+  type: 'test'
+  ...
+# {"scenarios":8,"actions":["REBALANCE_PROPOSAL","HOLD","HOLD","HOLD","HOLD","COST_BOUND_PROPOSAL","HOLD","HOLD"],"rerun":true,"negativeRoutes":3}
+# Subtest: interactive loopback endpoint executes every fixture on demand
+ok 17 - interactive loopback endpoint executes every fixture on demand
+  ---
+  duration_ms: 30.824125
+  type: 'test'
+  ...
+# Subtest: different directions for different target
+ok 18 - different directions for different target
+  ---
+  duration_ms: 0.462291
+  type: 'test'
+  ...
+# Subtest: band and cap
+ok 19 - band and cap
+  ---
+  duration_ms: 0.071875
+  type: 'test'
+  ...
+# Subtest: cost bound exact
+ok 20 - cost bound exact
+  ---
+  duration_ms: 0.069333
+  type: 'test'
+  ...
+# Subtest: same block and exact intermediate units required
+ok 21 - same block and exact intermediate units required
+  ---
+  duration_ms: 0.45475
+  type: 'test'
+  ...
+# Subtest: round-trip quote cost uses integer bounds
+ok 22 - round-trip quote cost uses integer bounds
+  ---
+  duration_ms: 0.84075
+  type: 'test'
+  ...
+# [{"legFeeBps":0,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":2,"utility":58},{"legFeeBps":10,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":6,"utility":54},{"legFeeBps":40,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":18,"utility":42},{"legFeeBps":100,"bandBaseline":"PROPOSE","guarded":"REBALANCE_PROPOSAL","cost":42,"utility":18},{"legFeeBps":150,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":62,"utility":null},{"legFeeBps":200,"bandBaseline":"PROPOSE","guarded":"HOLD","cost":82,"utility":null}]
+# Subtest: both legs cost plus fixed cost, no claimed profit
+ok 23 - both legs cost plus fixed cost, no claimed profit
+  ---
+  duration_ms: 0.792875
+  type: 'test'
+  ...
+# Subtest: caller supplied profit cannot change decision
+ok 24 - caller supplied profit cannot change decision
+  ---
+  duration_ms: 0.107459
+  type: 'test'
+  ...
+# Subtest: bad quote or stale quote
+ok 25 - bad quote or stale quote
+  ---
+  duration_ms: 0.143875
+  type: 'test'
+  ...
+# Subtest: no trade band and target cap
+ok 26 - no trade band and target cap
+  ---
+  duration_ms: 0.121083
+  type: 'test'
+  ...
+# Subtest: same-input no-trade-band baseline vs cost gate
+ok 27 - same-input no-trade-band baseline vs cost gate
+  ---
+  duration_ms: 0.488125
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 137.894625

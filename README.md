@@ -57,3 +57,7 @@ Run `node interactive.mjs`, open the printed loopback URL, and select **Inspect 
 Actual 1 USDT size-matched quote screening with two hypothetical owner benefit settings and local AI. Quote-only proxy; gas/valuation/complete allocation missing, hard HOLD.
 
 Run: `node allocation-agent.mjs`. See `evidence/agent-15.json` and stderr.
+
+### Current workflow update (December 2)
+
+Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.

@@ -40,3 +40,7 @@ Run: `node usdt-universe.mjs`. See evidence/run-13.json and .exit; no wallet, HS
 ## 14:00 current evidence UI
 
 POST /current-evidence uses fixed Node child command usdt-universe.mjs, single in-flight request, loopback origin checks, bounded output and time. No real transaction. QA evidence recorded separately.
+
+## 15:08 current workflow update
+
+Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.
