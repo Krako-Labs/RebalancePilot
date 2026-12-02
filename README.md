@@ -71,3 +71,8 @@ The current proof also shows an illustrative cash-only target allocation from hy
 ## 17:00 checkpoint — approval-gated preparation
 
 Current workflow includes round-trip quote loss plus a two-sided native gas proxy; same-block WHSK quote is not independent valuation. All actions remain HOLD.
+
+
+## Current verification checkpoint
+
+The current market workflow also checks the quoted block hash and timestamp across two public RPC endpoints after the AI run. A mismatch, stale block or unavailable endpoint remains HOLD. No trade is authorized.
