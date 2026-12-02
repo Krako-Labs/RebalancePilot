@@ -1,0 +1,122 @@
+{
+  "browser": "Chrome CDP",
+  "desktopAndMobileLayout": true,
+  "status": "Completed read/local workflow · 17db2718-16ed-4235-8f58-f0ac1dbce18d",
+  "summary": "WHSK: 60 bps · WITHIN_QUOTE_BOUND | WETH: 61 bps · WITHIN_QUOTE_BOUND | WBTC: 67 bps · WITHIN_QUOTE_BOUND | No rebalance executed.",
+  "proof": {
+    "runId": "17db2718-16ed-4235-8f58-f0ac1dbce18d",
+    "at": "2026-12-02T04:59:01.216Z",
+    "mode": "CURRENT_READ_OR_LOCAL_WORKFLOW_NO_REAL_PAYMENT_OR_TRADE",
+    "result": {
+      "mode": "PUBLIC_READ_ONLY",
+      "block": "0x1d7ce03",
+      "hash": "0x18f8d13783bc30a6e98cbab5ad00e8622bea7fc1dd657245a5de1f61832b1604",
+      "base": "USDT",
+      "results": [
+        {
+          "asset": "WHSK",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WHSK",
+          "fee": 500,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WHSK",
+          "fee": 3000,
+          "pool": "0x4ff515761864e7838b0adb8b5b2b8b7a068905dc",
+          "inputUSDT": "1000000",
+          "assetRaw": "12392084252315267372",
+          "returnUSDT": "994004",
+          "gas": "73970",
+          "reverseGas": "73920",
+          "lossBps": 60,
+          "status": "WITHIN_QUOTE_BOUND"
+        },
+        {
+          "asset": "WHSK",
+          "fee": 10000,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WETH",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WETH",
+          "fee": 500,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WETH",
+          "fee": 3000,
+          "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+          "inputUSDT": "1000000",
+          "assetRaw": "591353542123116",
+          "returnUSDT": "993961",
+          "gas": "73606",
+          "reverseGas": "82527",
+          "lossBps": 61,
+          "status": "WITHIN_QUOTE_BOUND"
+        },
+        {
+          "asset": "WETH",
+          "fee": 10000,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WBTC",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WBTC",
+          "fee": 500,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "WBTC",
+          "fee": 3000,
+          "pool": "0xd9ea2ce468957ba49ccc38c4758ed6ecd561449a",
+          "inputUSDT": "1000000",
+          "assetRaw": "1648",
+          "returnUSDT": "993345",
+          "gas": "81327",
+          "reverseGas": "73884",
+          "lossBps": 67,
+          "status": "WITHIN_QUOTE_BOUND"
+        },
+        {
+          "asset": "WBTC",
+          "fee": 10000,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "USDC",
+          "fee": 100,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "USDC",
+          "fee": 500,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "USDC",
+          "fee": 3000,
+          "status": "NO_POOL"
+        },
+        {
+          "asset": "USDC",
+          "fee": 10000,
+          "status": "NO_POOL"
+        }
+      ],
+      "execution": "NOT_AUTHORIZED",
+      "limit": "Independent same-block quotes, not consecutive swaps; excludes gas and does not establish asset valuation or allocation."
+    }
+  }
+}
