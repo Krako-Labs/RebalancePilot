@@ -26,3 +26,5 @@
 Added cost-report.mjs, regression test, actual execution evidence. No actual trade/payment or AI inference.
 
 - 10:00: fixed-size paired read-only quotes; no transaction or sequential pool-state simulation.
+
+- 11:00: allocation-universe.mjs actual public RPC route discovery; no wallet or spend, no live trade. See evidence/run-11.json and tests-11.log.

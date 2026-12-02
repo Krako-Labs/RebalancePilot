@@ -31,3 +31,7 @@ Run `node cost-report.mjs` for the bounded evidence workflow. No wallet or HSP c
 ### Bidirectional route diagnostic (Dec 2)
 
 Run `node roundtrip-diagnostic.mjs` for two independent same-block quotes, not sequential execution or return estimates. Gas excluded.
+
+### 12/2 11:00 KST — read-only supported-token route discovery
+
+Run `node allocation-universe.mjs`. Evidence: `evidence/run-11.json`. Official token addresses: https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Token-Contracts ; factory and quoter address facts from @hskswap/sdk-core 1.0.3 (MIT metadata, no imported package source). No trade execution, wallet or HSP.

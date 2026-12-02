@@ -1,0 +1,103 @@
+{
+  "mode": "PUBLIC_READ_ONLY",
+  "block": "0x1d7ba1e",
+  "hash": "0x6bae7cd3b8ea818f00897a70883de9efa3bfaf3139a4364ff7ebcf2f0fbb182f",
+  "units": {
+    "WHSK": true,
+    "WETH": true,
+    "WBTC": true,
+    "USDT": true,
+    "USDC": true
+  },
+  "results": [
+    {
+      "asset": "WHSK",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WHSK",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WHSK",
+      "fee": 3000,
+      "pool": "0xb580d654ce892181937aac80ea165950cb7d0e02",
+      "status": "TWO_INDEPENDENT_QUOTES",
+      "baseUSDC": "1",
+      "assetDecimals": 18,
+      "assetOutRaw": "755723850931880148",
+      "returnUSDCRaw": "36912",
+      "gas": "126428",
+      "reverseGas": "98349"
+    },
+    {
+      "asset": "WHSK",
+      "fee": 10000,
+      "pool": "0x9861246b8bdf619cc0e8c0422e0a662b51a2c3f4",
+      "status": "READ_OR_QUOTE_FAILED"
+    },
+    {
+      "asset": "WETH",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WETH",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WETH",
+      "fee": 3000,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WETH",
+      "fee": 10000,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WBTC",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WBTC",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WBTC",
+      "fee": 3000,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "WBTC",
+      "fee": 10000,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "USDT",
+      "fee": 100,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "USDT",
+      "fee": 500,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "USDT",
+      "fee": 3000,
+      "status": "NO_POOL"
+    },
+    {
+      "asset": "USDT",
+      "fee": 10000,
+      "status": "NO_POOL"
+    }
+  ],
+  "limit": "Candidate allocation universe only. Two independent quotes on unchanged state, not sequential swaps or executable route. No wallet, transaction, HSP or spend."
+}
