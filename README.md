@@ -67,3 +67,7 @@ Browser runs live quote AI screen. Strict schema addresses earlier truncated mar
 Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
 
 The current proof also shows an illustrative cash-only target allocation from hypothetical USDT marks and exact-size 1 USDT quotes for two deficits. Not actual holdings or expected returns.
+
+## 17:00 checkpoint — approval-gated preparation
+
+Current workflow includes round-trip quote loss plus a two-sided native gas proxy; same-block WHSK quote is not independent valuation. All actions remain HOLD.
