@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:12,000
+RebalancePilot compares expected allocation benefit with execution cost. In this synthetic low-cost case, a rebalance is proposed.
+
+2
+00:00:12,000 --> 00:00:24,000
+When trading costs exceed the modeled benefit, the same allocation request returns hold. It avoids an unnecessary trade.
+
+3
+00:00:24,000 --> 00:00:36,000
+A gas-cost limit independently blocks execution, even when a rebalance looks attractive. No holdings were moved.
+
+4
+00:00:36,000 --> 00:00:48,000
+Now we read real forward and reverse H S K Swap testnet quotes. The cost estimate is not a realized return or an executed rebalance.

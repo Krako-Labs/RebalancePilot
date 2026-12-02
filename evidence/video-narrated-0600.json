@@ -1,0 +1,37 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 900,
+      "nb_frames": "576",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "nb_frames": "2256"
+    }
+  ],
+  "format": {
+    "duration": "48.021333",
+    "size": "647437"
+  },
+  "sha256": "417e57628cd7902f4ae44296727835d59c4c56c59312bcf2d477ca4d7b512fb8",
+  "source": "fresh actual Chrome capture with time-adjusted scenes, synthetic local narration",
+  "sceneSeconds": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "audioMeanDb": -17.9,
+  "decodedBothStreams": true,
+  "visualHumanReview": "pending",
+  "audioHumanReview": "pending"
+}
