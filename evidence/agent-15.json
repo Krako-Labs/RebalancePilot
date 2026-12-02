@@ -1,0 +1,58 @@
+{
+  "mode": "LIVE QUOTE / HYPOTHETICAL POLICY SCREEN",
+  "block": "0x1d7d5b9",
+  "hash": "0x6a2ee4731f5315d0e484bf92ed454e6537e859432a40f324556d0478fee4161e",
+  "results": [
+    {
+      "raw": "```json\n{\n  \"status\": \"HOLD\",",
+      "model": "gemma3:4b",
+      "decision": {
+        "asset": "WETH",
+        "benefitBps": 30,
+        "best": {
+          "asset": "WETH",
+          "fee": 3000,
+          "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+          "inputUSDT": "1000000",
+          "assetRaw": "591353542123116",
+          "returnUSDT": "993961",
+          "gas": "73606",
+          "reverseGas": "82527",
+          "lossBps": 61,
+          "status": "WITHIN_QUOTE_BOUND"
+        },
+        "screen": "HOLD",
+        "action": "HOLD",
+        "reason": "Gas, independent valuation and complete allocation unverified",
+        "execution": "NOT_AUTHORIZED",
+        "ai": "REJECTED_MODEL_OUTPUT"
+      }
+    },
+    {
+      "raw": "```json\n{\n  \"status\": \"REVIEW_",
+      "model": "gemma3:4b",
+      "decision": {
+        "asset": "WETH",
+        "benefitBps": 100,
+        "best": {
+          "asset": "WETH",
+          "fee": 3000,
+          "pool": "0xb92b79ed6b370d5cfee2e14b1d0983c258304c16",
+          "inputUSDT": "1000000",
+          "assetRaw": "591353542123116",
+          "returnUSDT": "993961",
+          "gas": "73606",
+          "reverseGas": "82527",
+          "lossBps": 61,
+          "status": "WITHIN_QUOTE_BOUND"
+        },
+        "screen": "REVIEW_QUOTE",
+        "action": "HOLD",
+        "reason": "Gas, independent valuation and complete allocation unverified",
+        "execution": "NOT_AUTHORIZED",
+        "ai": "REJECTED_MODEL_OUTPUT"
+      }
+    }
+  ],
+  "limit": "One USDT probe, not portfolio value or executable allocation. Roundtrip cost is a screening proxy, not one-way cost. Gas unverified. No trade."
+}

@@ -51,3 +51,9 @@ Run `node usdt-universe.mjs` and inspect `evidence/run-13.json` and its exit sta
 ## Current evidence in the browser (December 2, 14:00)
 
 Run `node interactive.mjs`, open the printed loopback URL, and select **Inspect live allocation routes**. Read current USDT round-trip quotes across supported assets. Gas and valuation excluded; no rebalance is executed. The server starts the current workflow on every accepted request, rather than loading an old JSON file. The raw result is shown separately from fixture scenarios. A failed request displays unavailable, not fabricated evidence. Reproduce via `node qa-current.mjs`; no wallet or HSP access.
+
+## 15:00 read-only agent checkpoint
+
+Actual 1 USDT size-matched quote screening with two hypothetical owner benefit settings and local AI. Quote-only proxy; gas/valuation/complete allocation missing, hard HOLD.
+
+Run: `node allocation-agent.mjs`. See `evidence/agent-15.json` and stderr.
