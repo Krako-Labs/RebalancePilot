@@ -61,3 +61,9 @@ Run: `node allocation-agent.mjs`. See `evidence/agent-15.json` and stderr.
 ### Current workflow update (December 2)
 
 Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.
+
+## Native gas evidence (2026-12-02)
+
+Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
+
+The current proof also shows an illustrative cash-only target allocation from hypothetical USDT marks and exact-size 1 USDT quotes for two deficits. Not actual holdings or expected returns.

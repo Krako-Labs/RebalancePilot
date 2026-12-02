@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {cashOnlyPlan} from './cash-only-plan.mjs';
+const t={USDT:2500,WHSK:2500,WETH:2500,WBTC:2500};
+test('cash-only allocation buys two deficits and retains cash target',()=>{const p=cashOnlyPlan({USDT:4000000,WHSK:2000000,WETH:1000000,WBTC:1000000},t);assert.deepEqual(p.orders,[{asset:'WETH',inputUSDT:'1000000'},{asset:'WBTC',inputUSDT:'1000000'}]);assert.equal(p.execution,'NOT_AUTHORIZED')});
+test('no excess cash, band, or invalid target cannot create trades',()=>{assert.deepEqual(cashOnlyPlan({USDT:1000000,WHSK:5000000,WETH:1000000,WBTC:1000000},t).orders,[]);assert.deepEqual(cashOnlyPlan({USDT:201,WHSK:200,WETH:199,WBTC:200},t).orders,[]);assert.throws(()=>cashOnlyPlan({USDT:1,WHSK:1,WETH:1,WBTC:1},{...t,USDT:0}));});

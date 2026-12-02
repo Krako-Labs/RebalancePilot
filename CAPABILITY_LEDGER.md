@@ -44,3 +44,5 @@ POST /current-evidence uses fixed Node child command usdt-universe.mjs, single i
 ## 15:08 current workflow update
 
 Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.
+
+- Public native gas price plus 2x Quoter scenario; still no executable trade.
