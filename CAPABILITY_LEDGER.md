@@ -28,3 +28,7 @@ Added cost-report.mjs, regression test, actual execution evidence. No actual tra
 - 10:00: fixed-size paired read-only quotes; no transaction or sequential pool-state simulation.
 
 - 11:00: allocation-universe.mjs actual public RPC route discovery; no wallet or spend, no live trade. See evidence/run-11.json and tests-11.log.
+
+## 12:00 AI diagnostic checkpoint
+
+Local inference selects bounded fixture scenario; output enum checked, unknown rejected. See evidence/ai-12.json and tests-12.log. No AI authorization or live wallet/settlement.

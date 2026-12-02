@@ -1,0 +1,111 @@
+{
+  "mode": "LOCAL_DEMO_ONLY",
+  "results": [
+    {
+      "request": "Inspect a hypothetical allocation with low fees.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:19.188901Z",
+      "raw": "0\n",
+      "evalCount": 3,
+      "totalDurationNs": 191686625,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Low cost",
+        "baseline": "REBALANCE_PROPOSAL",
+        "guarded": {
+          "action": "REBALANCE_PROPOSAL",
+          "mode": "SIMULATION",
+          "delta": [
+            -2000,
+            0,
+            2000
+          ],
+          "drift": 2000,
+          "modeledBenefitBps": 60,
+          "modeledCostBps": 14,
+          "netPolicyUtilityBps": 46,
+          "execution": "NOT_AUTHORIZED"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect an allocation with expensive fees.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:19.366129Z",
+      "raw": "1\n",
+      "evalCount": 3,
+      "totalDurationNs": 170237708,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "High cost",
+        "baseline": "REBALANCE_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "uneconomic",
+          "mode": "SIMULATION",
+          "modeledBenefitBps": 60,
+          "modeledCostBps": 82
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect a quote with insufficient capacity.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:19.521308Z",
+      "raw": "2\n",
+      "evalCount": 3,
+      "totalDurationNs": 152952208,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Insufficient capacity",
+        "baseline": "REBALANCE_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "quote",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect an outdated sell quote.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:19.675891Z",
+      "raw": "3\n",
+      "evalCount": 3,
+      "totalDurationNs": 152769125,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "Stale sell quote",
+        "baseline": "REBALANCE_PROPOSAL",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "quote",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    },
+    {
+      "request": "Inspect a portfolio already at its target.",
+      "model": "gemma3:4b",
+      "createdAt": "2026-12-02T03:02:19.830805Z",
+      "raw": "4\n",
+      "evalCount": 3,
+      "totalDurationNs": 153010416,
+      "result": {
+        "status": "INSPECTED",
+        "scenario": "At target",
+        "baseline": "HOLD",
+        "guarded": {
+          "action": "HOLD",
+          "reason": "no-trade-band-or-cap",
+          "mode": "SIMULATION"
+        },
+        "execution": "LOCAL_DEMO_ONLY"
+      }
+    }
+  ]
+}
