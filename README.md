@@ -27,3 +27,7 @@ The internal evidence/demo-08.mp4 is a silent edited slideshow of actual browser
 ## 09:00 checkpoint
 
 Run `node cost-report.mjs` for the bounded evidence workflow. No wallet or HSP calls. See evidence/run-09.json and stderr; observations may fail closed.
+
+### Bidirectional route diagnostic (Dec 2)
+
+Run `node roundtrip-diagnostic.mjs` for two independent same-block quotes, not sequential execution or return estimates. Gas excluded.
