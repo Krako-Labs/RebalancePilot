@@ -1,129 +1,109 @@
 # RebalancePilot
 
-> **Submission update — December 3, 2026, 12:15 KST:** Initial DoraHacks submission completed: [Build 53043](https://dorahacks.io/build/53043) · [Current demo video](https://youtu.be/6-Or6Y9YqRs).
-> Selection, judging and award outcomes remain unconfirmed. Statements below about unsubmitted status, private visibility or excluded video work describe earlier checkpoints.
-> Controlled-input allocation decisions and read-only quotes; no actual portfolio was rebalanced, no swap was submitted, and no mainnet deployment was completed.
-> Implementation evidence remains at [dc5a782](https://github.com/Krako-Labs/RebalancePilot/commit/dc5a782938c30f42430b9e8a82f118a0f1f4b32a). This documentation update did not rerun tests.
-> **Public access update — December 3, 2026, 12:33 KST:** The repository is PUBLIC. Unauthenticated requests for repository metadata, README.md and core.mjs returned HTTP 200.
+**Decide whether a portfolio rebalance is worth the trading cost.**
 
-Compare threshold rebalancing with a cost-aware allocation decision. Low-cost fixture → proposal; high cost or gas bound → HOLD.
+A portfolio moves away from its target allocation as prices change. A rule that reacts only to this drift can propose trading even when fees and price impact make the adjustment too costly.
 
-HSK Chain Horizon Hackathon Seoul 2026 · Trading · Team Krako.
+RebalancePilot checks the quotes and costs for both trade legs, then returns a proposal or **HOLD** with a reason.
 
-**Start here:** Node.js 26, `node preview.mjs` → open the printed loopback URL. This is a fixture-only preview that runs real local project code, not a live transaction. Public HSKSwap quote reads and local AI review were previously recorded; HashKey Testnet RPC was verified. No swap or actual portfolio.
+**[Watch the demo · 1:51](https://youtu.be/6-Or6Y9YqRs)** · **[DoraHacks entry](https://dorahacks.io/build/53043)** · **[Run the local demo](#run-the-local-demo)**
 
-- [Judge preview](PREVIEW.md) — isolated scenario execution
-- [Submission preparation](SUBMISSION_DRAFT.md) — entry draft, evidence limits and approval gates
-- [Current evidence](CURRENT_STATUS.md) — reproducible checks and current blockers
-- [Private preview export](JUDGE_BUNDLE.md) — portable allowlisted fixture candidate
+Built by Team Krako for the **AI Agent Trading** track of HSK Chain Horizon Hackathon · Seoul.
 
 <br />
 
-## Development history (dated checkpoints)
+## Find what you need
 
-
-Cost-aware target allocation under owner-defined risk limits.
-
-HSK Seoul 2026, Track 1 Trading. Local decision spike only: not a production service, not live payment/trading. Run `node --test core.test.mjs`. See run card, concept comparison, capability ledger and evidence. Check target conservation, caps, drift and positive net modeled benefit; real quote, AI strategy, swaps pending.
-
-## Interactive local demo (December 2)
-
-Run `node interactive.mjs` and open the loopback URL printed in your terminal. Select a scenario and press **Run scenario**. The server runs the existing local workflow again on every request; the result is not a prerecorded HTML snapshot. Inputs are controlled fixtures, not wallet or live transaction inputs. ActionPay reads local filesystem capacity only. No HSP, actual payment, wallet, AI inference or deployment is claimed by this demo.
-
-Run the full local suite with `node --test --test-reporter=tap *.test.mjs`. Prior live-read evidence is under `evidence/`; its observations are timestamped, not current live prices. The four contest projects use a common contest-authored presentation and loopback transport pattern; business logic and test scenarios are separate. Eligibility of common helper code remains to be confirmed.
-
-## Additional local proof (December 2, 06:00)
-
-Gas-cost scenario: convert quote shortfall and a 2x quoter-gas/base-fee scenario into USDC minor units. Not actual wallet-specific gas estimation. `node --test gas-cost.test.mjs`.
-
-## Additional interactive proof cases
-
-Run the loopback demo with `node interactive.mjs`. The new scenarios exercise the latest proof module through the actual HTTP endpoint, not prerecorded outcomes. All trading inputs here are synthetic; no wallet or transaction. Payment examples use local mock receipts or signed fixtures, not HSP. ActionPay reads only the fixed contest artifact and each scenario uses an isolated order. See `evidence/browser-07.json` and `evidence/tests-07.log`.
-
-## Reproduce the browser proof (December 2, 08:00)
-
-Run node qa-browser.mjs with Node 26 and Chrome (standard macOS path or CHROME_BIN). The browser checks all scenarios and verifies visible evidence mode. Read-only HSK quotes and gas scenario: evidence/gas-cost-06.json. No actual rebalance or wallet-specific gas estimate.
-
-The internal evidence/demo-08.mp4 is a silent edited slideshow of actual browser captures, not continuous footage or a final submission. See evidence/browser-08.json and evidence/tests-08.log. Common contest-authored UI and QA patterns are disclosed; permission for common helpers remains unconfirmed.
-
-## 09:00 checkpoint
-
-Run `node cost-report.mjs` for the bounded evidence workflow. No wallet or HSP calls. See evidence/run-09.json and stderr; observations may fail closed.
-
-### Bidirectional route diagnostic (Dec 2)
-
-Run `node roundtrip-diagnostic.mjs` for two independent same-block quotes, not sequential execution or return estimates. Gas excluded.
-
-### 12/2 11:00 KST — read-only supported-token route discovery
-
-Run `node allocation-universe.mjs`. Evidence: `evidence/run-11.json`. Official token addresses: https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Token-Contracts ; factory and quoter address facts from @hskswap/sdk-core 1.0.3 (MIT metadata, no imported package source). No trade execution, wallet or HSP.
-
-## Local AI scenario inspection (12:00 KST)
-
-Run `node ai-inspect.mjs` with the existing local Ollama gemma3:4b model. The model selects a predefined diagnostic, not a transaction, payment, or device command. Deterministic fixture guards remain authoritative. Evidence: evidence/ai-12.json. Common small local inference adapter; separate scenario logic. Not live autonomous execution.
-
-The initial AI diagnostic benchmark had classification errors. The revised prompt and CLI report a nonzero exit for a wrong fixture selection. The selector is not a verified user intent or decision-maker; manual selection remains the deterministic baseline. No new UI integration. See evidence/ai-12b.json for the revised results.
+- [See the difference](#see-the-difference) — proposal versus HOLD on the same allocation drift.
+- [Run the local demo](#run-the-local-demo) — clone, start and try a scenario.
+- [What is built and verified](#what-is-built-and-verified) — implementation and recorded evidence.
+- [Prototype scope](#prototype-scope) — what the results do and do not establish.
+- [Code and documentation](#code-and-documentation) — where to inspect the implementation.
 
 <br />
 
-## Bounded workflow (local/read-only)
+## See the difference
 
-Run `node usdt-universe.mjs` and inspect `evidence/run-13.json` and its exit status. This is not a completed onchain trade or HSP payment.
+The [video](https://youtu.be/6-Or6Y9YqRs) shows the running app at **00:47–01:21**. Each click executes the project's actual decision code with controlled test inputs.
 
-## Current evidence in the browser (December 2, 14:00)
+| Scenario | Drift-only baseline | RebalancePilot |
+| --- | --- | --- |
+| Low cost | Propose | Propose |
+| High cost | Propose | **HOLD** — `uneconomic` |
+| Stale sell quote | Propose | **HOLD** — `quote` |
 
-Run `node interactive.mjs`, open the printed loopback URL, and select **Inspect live allocation routes**. Read current USDT round-trip quotes across supported assets. Gas and valuation excluded; no rebalance is executed. The server starts the current workflow on every accepted request, rather than loading an old JSON file. The raw result is shown separately from fixture scenarios. A failed request displays unavailable, not fabricated evidence. Reproduce via `node qa-current.mjs`; no wallet or HSP access.
+**The policy value is a configured preference, not a forecast of investment profit.** A proposal is a decision for a separate authorized execution step.
 
-## 15:00 read-only agent checkpoint
+“Propose” is the app's `REBALANCE_PROPOSAL` result. The separate **Gas breaches bound** scenario also returns HOLD: quote-only cost fits the bound, but adding the modeled gas cost exceeds it. The preview also includes insufficient capacity, an allocation already at target and unknown gas.
 
-Actual 1 USDT size-matched quote screening with two hypothetical owner benefit settings and local AI. Quote-only proxy; gas/valuation/complete allocation missing, hard HOLD.
-
-Run: `node allocation-agent.mjs`. See `evidence/agent-15.json` and stderr.
-
-### Current workflow update (December 2)
-
-Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.
-
-## Native gas evidence (2026-12-02)
-
-Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
-
-The current proof also shows an illustrative cash-only target allocation from hypothetical USDT marks and exact-size 1 USDT quotes for two deficits. Not actual holdings or expected returns.
-
-## 17:00 checkpoint — approval-gated preparation
-
-Current workflow includes round-trip quote loss plus a two-sided native gas proxy; same-block WHSK quote is not independent valuation. All actions remain HOLD.
-
-
-## Current verification checkpoint
-
-The current market workflow also checks the quoted block hash and timestamp across two public RPC endpoints after the AI run. A mismatch, stale block or unavailable endpoint remains HOLD. No trade is authorized.
-
-
-## 20:00 KST regression checkpoint
-
-Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.
-
-
-## Submission preparation
-
-See [submission draft and video outline](SUBMISSION_DRAFT.md). Initial submission testnet and later mainnet requirements are separate. No actual transaction or payment is claimed.
-
-Run `node testnet-preflight.mjs` for public HashKey testnet chain/block/gas verification; not a DEX route or execution.
-
-
-## 22:00 KST checkpoint
-
-Use the **Check testnet** button in the local demo to run a fresh Chain 133 public RPC preflight. It does not execute a swap or verify a DEX route. The separate existing market workflow uses mainnet read-only quotes.
+At **01:21–01:36**, the video presents earlier HSKSwap testnet quote evidence. That slide is separate from the local app recording.
 
 <br />
 
-## Judge walkthrough (December 2, 23:00 KST)
+## Run the local demo
 
-Run `node interactive.mjs` and select the scenarios shown in the recorded walkthrough. The app runs actual local code for each click. The comparison uses controlled inputs; it is not evidence of an on-chain swap or HSP payment. The silent browser recording is `evidence/judge-2300.mp4` and the checked scenario outcomes are `evidence/judge-2300.json`. Reproduce the recording with `CAPTURE_DIR=/path/to/empty/folder node judge-record.mjs` (Chrome and Node 26). No final public video URL is claimed.
+Install **Node.js 26**, then run:
+
+```sh
+git clone https://github.com/Krako-Labs/RebalancePilot.git
+cd RebalancePilot
+node --version
+node preview.mjs
+```
+
+No `npm install` step is needed for this preview. It uses Node's built-in modules and local project files.
+
+Open the exact loopback URL printed in your terminal.
+
+1. Select **Low cost** and click **Run scenario**. Expect `REBALANCE_PROPOSAL`.
+2. Select **High cost** and run again. Expect `HOLD` with reason `uneconomic`.
+3. Open **Inspect actual result and input** to see the calculation and the synthetic input.
+
+The preview runs locally and contacts no external service. It does not call a model, connect a wallet or submit a transaction. Press **Ctrl+C** in the terminal to stop it.
 
 <br />
 
-## Isolated judge preview
+## What is built and verified
 
-Run `node preview.mjs` for a fixture-only, loopback demo with operator routes removed. See [preview architecture and limits](PREVIEW.md). No external deployment or settlement is claimed.
+| Component | Implemented behavior and evidence |
+| --- | --- |
+| Allocation decision | Validates the policy and both trade legs, then proposes or holds. [Decision code](workflow.mjs) · [scenario inputs](demo-cases.mjs) |
+| Local verification | **47/47 regression tests** and **16/16 Chrome scenario checks** at desktop and mobile widths. [TAP output](evidence/tests-0800.tap) · [browser results](evidence/browser-0800.json) |
+| Testnet reads | Real forward and reverse HSKSwap quotes on **HashKey Chain testnet, chain 133**. These are independent reads at the same block. [Recorded result](evidence/sponsor-0800.json) |
+| Separate AI review | A local Gemma 3 4B model through Ollama reviews a bounded quote screen. Strict output checks and deterministic rules keep execution at HOLD. [Review workflow](allocation-agent.mjs) |
+
+The linked verification results were recorded on December 3, 2026, at implementation checkpoint [`dc5a782`](https://github.com/Krako-Labs/RebalancePilot/commit/dc5a782938c30f42430b9e8a82f118a0f1f4b32a).
+
+To run the local regression suite yourself:
+
+```sh
+node --test --test-reporter=tap *.test.mjs
+```
+
+Chrome is needed only for the separate browser checks. See [current evidence](CURRENT_STATUS.md) for commands and earlier checkpoints.
+
+<br />
+
+## Prototype scope
+
+**No actual portfolio was rebalanced, no swap was submitted, and no investment return was measured.**
+
+- The preview uses fixed synthetic allocations and cost inputs. It does not read wallet holdings or accept an arbitrary portfolio.
+- Quote capacity is a modeled input. Gas scenarios are screening estimates, not wallet-specific transaction estimates.
+- Forward and reverse testnet quotes are independent reads, not the result of sequential swaps.
+- The separate live-data workflow remains at HOLD while complete portfolio evidence, independent valuation and executable transaction-cost verification are unresolved.
+- The repository is public and the initial DoraHacks entry is submitted. Mainnet deployment, Demo Day selection and award outcomes are not complete or confirmed.
+
+<br />
+
+## Code and documentation
+
+- [`workflow.mjs`](workflow.mjs) — allocation policy, quote checks and decision calculation.
+- [`preview.mjs`](preview.mjs) and [`preview.html`](preview.html) — the local app.
+- [`gas-cost.mjs`](gas-cost.mjs) — the separate total-cost screen.
+- [Preview guide](PREVIEW.md) — loopback architecture and boundaries.
+- [Testnet evidence guide](SPONSOR_CHAIN_CHECK.md) — read-only chain integration.
+- [Current evidence](CURRENT_STATUS.md) — recorded checks and implementation limits.
+- [Development history](docs/README_HISTORY.md) — dated notes from the earlier README.
+
+Presentation and local transport patterns are shared with other Team Krako contest entries. RebalancePilot's allocation policy, cost checks and scenarios are separate.

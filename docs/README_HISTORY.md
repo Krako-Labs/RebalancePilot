@@ -1,0 +1,115 @@
+# RebalancePilot — development history
+
+These dated notes are preserved from the former README at commit `5e2179bd5bab749c1a5868ce18fac32536c6cee4`. They describe the state at each checkpoint, including limitations or submission plans that later changed.
+
+Use the [current README](../README.md) for the demo and setup, and [CURRENT_STATUS](../CURRENT_STATUS.md) for implementation evidence. This archive is not the current setup guide. Commands and plain file paths in the historical notes assume the repository root; Markdown links have been adjusted for this archive location.
+
+<br />
+
+## Dated checkpoints
+
+Cost-aware target allocation under owner-defined risk limits.
+
+HSK Seoul 2026, Track 1 Trading. Local decision spike only: not a production service, not live payment/trading. Run `node --test core.test.mjs`. See run card, concept comparison, capability ledger and evidence. Check target conservation, caps, drift and positive net modeled benefit; real quote, AI strategy, swaps pending.
+
+## Interactive local demo (December 2)
+
+Run `node interactive.mjs` and open the loopback URL printed in your terminal. Select a scenario and press **Run scenario**. The server runs the existing local workflow again on every request; the result is not a prerecorded HTML snapshot. Inputs are controlled fixtures, not wallet or live transaction inputs. ActionPay reads local filesystem capacity only. No HSP, actual payment, wallet, AI inference or deployment is claimed by this demo.
+
+Run the full local suite with `node --test --test-reporter=tap *.test.mjs`. Prior live-read evidence is under `evidence/`; its observations are timestamped, not current live prices. The four contest projects use a common contest-authored presentation and loopback transport pattern; business logic and test scenarios are separate. Eligibility of common helper code remains to be confirmed.
+
+## Additional local proof (December 2, 06:00)
+
+Gas-cost scenario: convert quote shortfall and a 2x quoter-gas/base-fee scenario into USDC minor units. Not actual wallet-specific gas estimation. `node --test gas-cost.test.mjs`.
+
+## Additional interactive proof cases
+
+Run the loopback demo with `node interactive.mjs`. The new scenarios exercise the latest proof module through the actual HTTP endpoint, not prerecorded outcomes. All trading inputs here are synthetic; no wallet or transaction. Payment examples use local mock receipts or signed fixtures, not HSP. ActionPay reads only the fixed contest artifact and each scenario uses an isolated order. See `evidence/browser-07.json` and `evidence/tests-07.log`.
+
+## Reproduce the browser proof (December 2, 08:00)
+
+Run node qa-browser.mjs with Node 26 and Chrome (standard macOS path or CHROME_BIN). The browser checks all scenarios and verifies visible evidence mode. Read-only HSK quotes and gas scenario: evidence/gas-cost-06.json. No actual rebalance or wallet-specific gas estimate.
+
+The internal evidence/demo-08.mp4 is a silent edited slideshow of actual browser captures, not continuous footage or a final submission. See evidence/browser-08.json and evidence/tests-08.log. Common contest-authored UI and QA patterns are disclosed; permission for common helpers remains unconfirmed.
+
+## 09:00 checkpoint
+
+Run `node cost-report.mjs` for the bounded evidence workflow. No wallet or HSP calls. See evidence/run-09.json and stderr; observations may fail closed.
+
+### Bidirectional route diagnostic (Dec 2)
+
+Run `node roundtrip-diagnostic.mjs` for two independent same-block quotes, not sequential execution or return estimates. Gas excluded.
+
+### 12/2 11:00 KST — read-only supported-token route discovery
+
+Run `node allocation-universe.mjs`. Evidence: `evidence/run-11.json`. Official token addresses: https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Token-Contracts ; factory and quoter address facts from @hskswap/sdk-core 1.0.3 (MIT metadata, no imported package source). No trade execution, wallet or HSP.
+
+## Local AI scenario inspection (12:00 KST)
+
+Run `node ai-inspect.mjs` with the existing local Ollama gemma3:4b model. The model selects a predefined diagnostic, not a transaction, payment, or device command. Deterministic fixture guards remain authoritative. Evidence: evidence/ai-12.json. Common small local inference adapter; separate scenario logic. Not live autonomous execution.
+
+The initial AI diagnostic benchmark had classification errors. The revised prompt and CLI report a nonzero exit for a wrong fixture selection. The selector is not a verified user intent or decision-maker; manual selection remains the deterministic baseline. No new UI integration. See evidence/ai-12b.json for the revised results.
+
+<br />
+
+## Bounded workflow (local/read-only)
+
+Run `node usdt-universe.mjs` and inspect `evidence/run-13.json` and its exit status. This is not a completed onchain trade or HSP payment.
+
+## Current evidence in the browser (December 2, 14:00)
+
+Run `node interactive.mjs`, open the printed loopback URL, and select **Inspect live allocation routes**. Read current USDT round-trip quotes across supported assets. Gas and valuation excluded; no rebalance is executed. The server starts the current workflow on every accepted request, rather than loading an old JSON file. The raw result is shown separately from fixture scenarios. A failed request displays unavailable, not fabricated evidence. Reproduce via `node qa-current.mjs`; no wallet or HSP access.
+
+## 15:00 read-only agent checkpoint
+
+Actual 1 USDT size-matched quote screening with two hypothetical owner benefit settings and local AI. Quote-only proxy; gas/valuation/complete allocation missing, hard HOLD.
+
+Run: `node allocation-agent.mjs`. See `evidence/agent-15.json` and stderr.
+
+### Current workflow update (December 2)
+
+Browser runs live quote AI screen. Strict schema addresses earlier truncated markdown; deterministic gate still HOLD regardless of model.
+
+## Native gas evidence (2026-12-02)
+
+Current workflow reads public HSK gas price and shows a 2x Quoter gas-unit scenario in native HSK wei. This is not a wallet-specific transaction estimate, USD conversion or permission to trade. Final action remains HOLD.
+
+The current proof also shows an illustrative cash-only target allocation from hypothetical USDT marks and exact-size 1 USDT quotes for two deficits. Not actual holdings or expected returns.
+
+## 17:00 checkpoint — approval-gated preparation
+
+Current workflow includes round-trip quote loss plus a two-sided native gas proxy; same-block WHSK quote is not independent valuation. All actions remain HOLD.
+
+
+## Current verification checkpoint
+
+The current market workflow also checks the quoted block hash and timestamp across two public RPC endpoints after the AI run. A mismatch, stale block or unavailable endpoint remains HOLD. No trade is authorized.
+
+
+## 20:00 KST regression checkpoint
+
+Reject malformed/noncanonical RPC block timestamps before using freshness evidence. No execution. Reproduce with node --test *.test.mjs. Evidence: evidence/tests-2000.tap. No wallet use, order, signing, submission or settlement.
+
+
+## Submission preparation
+
+See [submission draft and video outline](../SUBMISSION_DRAFT.md). Initial submission testnet and later mainnet requirements are separate. No actual transaction or payment is claimed.
+
+Run `node testnet-preflight.mjs` for public HashKey testnet chain/block/gas verification; not a DEX route or execution.
+
+
+## 22:00 KST checkpoint
+
+Use the **Check testnet** button in the local demo to run a fresh Chain 133 public RPC preflight. It does not execute a swap or verify a DEX route. The separate existing market workflow uses mainnet read-only quotes.
+
+<br />
+
+## Judge walkthrough (December 2, 23:00 KST)
+
+Run `node interactive.mjs` and select the scenarios shown in the recorded walkthrough. The app runs actual local code for each click. The comparison uses controlled inputs; it is not evidence of an on-chain swap or HSP payment. The silent browser recording is `evidence/judge-2300.mp4` and the checked scenario outcomes are `evidence/judge-2300.json`. Reproduce the recording with `CAPTURE_DIR=/path/to/empty/folder node judge-record.mjs` (Chrome and Node 26). No final public video URL is claimed.
+
+<br />
+
+## Isolated judge preview
+
+Run `node preview.mjs` for a fixture-only, loopback demo with operator routes removed. See [preview architecture and limits](../PREVIEW.md). No external deployment or settlement is claimed.
