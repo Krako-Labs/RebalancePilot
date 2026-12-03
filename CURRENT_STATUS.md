@@ -1,5 +1,11 @@
 # RebalancePilot — current evidence, 2026-12-03 01:00 KST
 
+> **Submission update — December 3, 2026, 12:15 KST:** Initial DoraHacks submission completed: [Build 53043](https://dorahacks.io/build/53043) · [Current demo video](https://youtu.be/6-Or6Y9YqRs).
+> Selection, judging and award outcomes remain unconfirmed. Statements below about unsubmitted status or excluded video work describe earlier checkpoints.
+> Controlled-input allocation decisions and read-only quotes; no actual portfolio was rebalanced, no swap was submitted, and no mainnet deployment was completed.
+> Implementation evidence remains at [dc5a782](https://github.com/Krako-Labs/RebalancePilot/commit/dc5a782938c30f42430b9e8a82f118a0f1f4b32a). This documentation update did not rerun tests.
+> The repository remains private. Judge access to the private code is not yet verified.
+
 Compare threshold rebalancing with a cost-aware allocation decision. Low-cost fixture → proposal; high cost or gas bound → HOLD.
 
 ## Reproduce
