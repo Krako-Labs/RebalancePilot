@@ -1,0 +1,36 @@
+{
+  "reviewedAt": "2026-12-03T04:10:04.785952+00:00",
+  "project": "RebalancePilot",
+  "baseline": "5e2179bd5bab749c1a5868ce18fac32536c6cee4",
+  "testCommand": "node --test --test-reporter=tap *.test.mjs",
+  "testsPassed": 47,
+  "testScope": "fixture and loopback; no live financial, RPC or model calls",
+  "actualTransactionsThisReview": 0,
+  "signaturesThisReview": 0,
+  "deploymentsThisReview": 0,
+  "executionAuthorization": "NOT_AUTHORIZED",
+  "changes": "current rules and implementation review; no runtime source change",
+  "officialPagesObservedAt": "2026-12-03T13:07:00+09:00",
+  "officialSources": [
+    "https://dorahacks.io/hackathon/hskchainseoul/detail",
+    "https://dorahacks.io/hackathon/hskchainseoul/tracks",
+    "https://dorahacks.io/hackathon/hskchainseoul/q&a",
+    "https://luma.com/mwn8lt3q"
+  ],
+  "sha256": {
+    "workflow.mjs": "fc42b8c96837b5f755a35e4a52ff207e02dfb3efeb2edd3821a1126ba1af446b",
+    "gas-cost.mjs": "59574c12c40fff282f2d8d8a4dd95c556be2a0f11d8cd7cdd22cbcb8179bedbf",
+    "allocation-agent.mjs": "9e0bf319a513a87b7e767ff156a7801c6e59674ad6ca0cc48613d0e985776331",
+    "RULE_COMPLIANCE.md": "b1336a9515024912469d45892badb9d26c3a1ecc38a1d5a52526fce77c3fb3a9",
+    "SUBMISSION_DRAFT.md": "3154441bc616589593045553ca79efcfd945662f2214d1336fcaf7695c85737d",
+    "evidence/rule-audit-20261203-tests.tap": "42eaf1e05e53a9791d19254830d0f11872ea410cee0e43c964be7b11db8153a4"
+  },
+  "limits": [
+    "No autonomous trading or wallet-specific transaction execution implemented",
+    "No mainnet project deployment",
+    "Post-cutoff commit treatment unconfirmed",
+    "Organizer selection and eligibility decision unconfirmed",
+    "License not selected; shared contest-authored code disclosed"
+  ],
+  "officialObservationScope": "Root re-read Details, Tracks and Q&A in the public browser; reviewer independently retrieved Luma and compared the saved rule observations."
+}

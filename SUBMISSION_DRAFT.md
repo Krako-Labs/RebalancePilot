@@ -1,5 +1,7 @@
 # RebalancePilot — Submission draft
 
+> **Historical pre-submission draft.** The initial Build is submitted. The repository is public, and the demo video is available at the submitted link. The pending gates below describe the earlier draft, not current submission status. See [the current rules and implementation review](RULE_COMPLIANCE.md) for verified status and remaining work.
+
 HSK Chain Horizon Hackathon Seoul 2026 · Track: Trading · Team Krako
 
 Rebalance a portfolio only when modeled benefit exceeds quote costs and risk limits.
