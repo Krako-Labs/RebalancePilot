@@ -1,4 +1,18 @@
-# RebalancePilot — current evidence, 2026-12-03 01:00 KST
+# RebalancePilot — current evidence, December 3, 2026
+
+## Rules review — December 3, 2026, 13:16 KST
+
+**47/47 local regression tests passed** after integrating the latest README changes. Rechecked allocation and cost guards. This review made no runtime change.
+
+[Rules and implementation review](RULE_COMPLIANCE.md) · [Test output](evidence/rule-audit-20261203-tests.tap) · [Scope and source hashes](evidence/rule-audit-20261203.json) · [Reviewed commit](https://github.com/Krako-Labs/RebalancePilot/commit/1524663a4f6f9a6ff96780462fb571b9ffff3df9)
+
+The official Details, Tracks and Q&A were re-read. Initial submissions may use testnet; selected Demo Day teams and prize recipients have later mainnet requirements. The current prototype remains a proposal and read-only evidence workflow. It has no actual trading execution or project mainnet deployment. The tests used fixtures and loopback servers; browser, RPC and model evidence was not refreshed. Treatment of commits after the submission cutoff is unconfirmed.
+
+<br />
+
+## Earlier checkpoints
+
+The records below describe earlier checks and implementation states. The review above and linked rules document are the current reference.
 
 > **Submission update — December 3, 2026, 12:15 KST:** Initial DoraHacks submission completed: [Build 53043](https://dorahacks.io/build/53043) · [Current demo video](https://youtu.be/6-Or6Y9YqRs).
 > Selection, judging and award outcomes remain unconfirmed. Statements below about unsubmitted status, private visibility or excluded video work describe earlier checkpoints.

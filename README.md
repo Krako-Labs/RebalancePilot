@@ -68,11 +68,11 @@ The preview runs locally and contacts no external service. It does not call a mo
 | Component | Implemented behavior and evidence |
 | --- | --- |
 | Allocation decision | Validates the policy and both trade legs, then proposes or holds. [Decision code](workflow.mjs) · [scenario inputs](demo-cases.mjs) |
-| Local verification | **47/47 regression tests** and **16/16 Chrome scenario checks** at desktop and mobile widths. [TAP output](evidence/tests-0800.tap) · [browser results](evidence/browser-0800.json) |
+| Local verification | **47/47 regression tests** rerun for the current rules review. Earlier **16/16 Chrome scenario checks** cover desktop and mobile widths. [Current TAP output](evidence/rule-audit-20261203-tests.tap) · [earlier browser results](evidence/browser-0800.json) |
 | Testnet reads | Real forward and reverse HSKSwap quotes on **HashKey Chain testnet, chain 133**. These are independent reads at the same block. [Recorded result](evidence/sponsor-0800.json) |
 | Separate AI review | A local Gemma 3 4B model through Ollama reviews a bounded quote screen. Strict output checks and deterministic rules keep execution at HOLD. [Review workflow](allocation-agent.mjs) |
 
-The linked verification results were recorded on December 3, 2026, at implementation checkpoint [`dc5a782`](https://github.com/Krako-Labs/RebalancePilot/commit/dc5a782938c30f42430b9e8a82f118a0f1f4b32a).
+The regression suite was rerun on December 3, 2026, for the current rules review, with no runtime change. The browser and testnet results remain earlier evidence from implementation checkpoint [`dc5a782`](https://github.com/Krako-Labs/RebalancePilot/commit/dc5a782938c30f42430b9e8a82f118a0f1f4b32a).
 
 To run the local regression suite yourself:
 
@@ -103,6 +103,7 @@ Chrome is needed only for the separate browser checks. See [current evidence](CU
 - [`gas-cost.mjs`](gas-cost.mjs) — the separate total-cost screen.
 - [Preview guide](PREVIEW.md) — loopback architecture and boundaries.
 - [Testnet evidence guide](SPONSOR_CHAIN_CHECK.md) — read-only chain integration.
+- [Rules and implementation review](RULE_COMPLIANCE.md) — official requirements, current evidence and remaining work.
 - [Current evidence](CURRENT_STATUS.md) — recorded checks and implementation limits.
 - [Development history](docs/README_HISTORY.md) — dated notes from the earlier README.
 
